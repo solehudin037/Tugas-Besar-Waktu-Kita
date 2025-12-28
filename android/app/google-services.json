@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "92671669310",
+    "project_id": "tubesmobile-58104",
+    "storage_bucket": "tubesmobile-58104.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:92671669310:android:c7c91b666d1432e91f0d6f",
+        "android_client_info": {
+          "package_name": "com.example.waktu_kita"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDd9K1xgdjNaSRuBjJKDJrdAg-Lrlhhhig"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
